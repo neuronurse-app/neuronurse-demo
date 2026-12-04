@@ -1,5 +1,5 @@
-/* NeuroNurse Demo 1.18.5 - offline cache (PWA) */
-var CACHE = 'neuronurse-demo-v1.18.5';
+/* NeuroNurse Demo 1.27.32 - offline cache (PWA) */
+var CACHE = 'neuronurse-demo-v1.27.32';
 var ASSETS = ['./', './index.html', './manifest.json', './icon-512.png'];
 
 self.addEventListener('install', function (e) {
